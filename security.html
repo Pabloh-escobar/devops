@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f7f7f2">
+  <meta name="description" content="A practical DevSecOps companion curriculum covering threat modelling, OWASP, identity, secrets, CI/CD security, containers, Kubernetes and incident response.">
+  <title>DevSecOps — DevOps Fieldnotes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css"><script defer src="assets/js/data.js"></script><script defer src="assets/js/site.js"></script>
+</head>
+<body data-page="security">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="site-header"></div>
+  <main id="main">
+    <section class="page-hero shell">
+      <p class="eyebrow"><span class="eyebrow-dot"></span> THE SECURITY THREAD / DEVSECOPS</p>
+      <h1>Ship with care.<br><em>Operate with evidence.</em></h1>
+      <div class="page-hero-bottom"><p>Security is integrated into the DevOps plan, not placed in a separate room at the end. This companion track adds defensive security thinking to the same Git repositories, infrastructure, pipelines, containers and Kubernetes workloads you build.</p><div class="page-hero-aside"><strong>06</strong><span>security modules</span><strong>12</strong><span>weeks of practice</span></div></div>
+    </section>
+    <section class="security-principles shell section-pad">
+      <div class="section-index"><span>01</span><span>THE PRINCIPLES</span></div>
+      <div class="principle-grid"><article><span>01</span><h3>Least privilege</h3><p>Grant the smallest identity and permission set needed for a task. Prefer roles and short-lived credentials where supported.</p></article><article><span>02</span><h3>Secure defaults</h3><p>Keep services private until exposure is intentional. Restrict ports, access paths, container privileges and cluster permissions.</p></article><article><span>03</span><h3>Automated checks</h3><p>Use repeatable scanning, tests and policy checks as feedback—not as a substitute for understanding the finding.</p></article><article><span>04</span><h3>Visible operations</h3><p>Collect enough logs, metrics and audit signals to detect, investigate, recover and learn from incidents.</p></article></div>
+    </section>
+    <section class="security-pipeline dark-panel"><div class="shell"><p class="eyebrow eyebrow-light">DEFENCE THROUGH THE DELIVERY LIFECYCLE</p><h2>One workflow.<br><em>Several control points.</em></h2><div class="pipeline-stages"><div><span>01</span><strong>Plan</strong><small>Threat model</small></div><i>→</i><div><span>02</span><strong>Code</strong><small>Review & scan</small></div><i>→</i><div><span>03</span><strong>Build</strong><small>Dependencies & image</small></div><i>→</i><div><span>04</span><strong>Release</strong><small>Provenance & identity</small></div><i>→</i><div><span>05</span><strong>Deploy</strong><small>RBAC & policy</small></div><i>→</i><div><span>06</span><strong>Run</strong><small>Detect & recover</small></div></div><p class="pipeline-footnote">Security activities are selected for the system being built. Do not add tools just to create more green checks; understand what each control covers and what it does not.</p></div></section>
+    <section class="security-modules shell section-pad"><div class="section-index"><span>02</span><span>THE SIX LEARNING MODULES</span></div><div id="security-module-list"></div></section>
+    <section class="safe-lab-note shell"><div class="safe-lab-mark">!</div><div><p class="eyebrow">ETHICAL AND COST-SAFE PRACTICE</p><h2>Keep the lab inside<br><em>the permission boundary.</em></h2><p>Only test systems you own or have explicit permission to assess. Use deliberately vulnerable training applications such as OWASP Juice Shop in a local or approved environment. Never scan random public hosts, production systems or another person’s account. Use disposable credentials and sample data. Before AWS exercises, check pricing, set budgets/alerts where available and destroy temporary resources after the lab.</p><div class="safe-resource-links"><a href="https://owasp.org/www-project-juice-shop/" target="_blank" rel="noopener">OWASP Juice Shop ↗</a><a href="https://portswigger.net/web-security" target="_blank" rel="noopener">PortSwigger Academy ↗</a><a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener">OWASP Top 10:2025 ↗</a></div></div></section>
+  </main>
+  <div id="site-footer"></div>
+</body>
+</html>
